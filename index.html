@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quizz dos Sneakers: Hype Test</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div id="start-screen" class="screen active">
+            <h1 class="title">Quizz dos Sneakers</h1>
+            <p class="description">Do Air Jordan 1 ao Yeezy, teste seus conhecimentos sobre a cultura sneaker. Amarre seus cadarços e vamos ver se você é um verdadeiro Sneakerhead!</p>
+            <button id="start-button" class="btn">Começar o Quizz</button>
+        </div>
+
+        <div id="quiz-screen" class="screen">
+            <div id="hud">
+                <div id="progress-container">
+                    <div id="progress-bar"></div>
+                </div>
+                <div id="question-counter"></div>
+            </div>
+            <h2 id="question-text"></h2>
+            <div id="answer-buttons" class="btn-grid">
+                </div>
+        </div>
+
+        <div id="result-screen" class="screen">
+            <h2 id="result-title" class="title"></h2>
+            <p id="score-text" class="score"></p>
+            <p id="feedback-text" class="description"></p>
+            <div class="result-actions">
+                <button id="replay-button" class="btn">Jogar Novamente</button>
+                <button id="copy-result-button" class="btn secondary">Copiar Resultado</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
